@@ -34,7 +34,7 @@ const SignInPage = async({searchParams}:SignInPageProps) => {
       <CardHeader className="items-center text-center">
         <div className="mb-6 flex justify-center pt-2">
           <Image
-            src="/Pr_transparent.png"
+            src="/Pr_transparent.svg"
             alt="Pretty AI Code Reviewer"
             width={100}
             height={100}
